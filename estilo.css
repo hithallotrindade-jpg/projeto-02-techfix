@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background-color: #f5f7fa;
+}
+
+header {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 44px;
+    margin: 0 0 10px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+#inicio {
+    text-align: center;
+    background-color: white;
+    max-width: none;
+}
+
+#inicio h2 {
+    font-size: 38px;
+}
+
+#inicio p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.servico {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.servico h3 {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+#sobre {
+    background-color: white;
+    max-width: none;
+}
+
+#sobre p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#contato {
+    text-align: center;
+}
+
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.destaque {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.servico strong {
+    display: block;
+    margin-top: 20px;
+    color: #2563eb;
+    font-size: 18px;
+}
+
+#diferenciais {
+    background-color: #f5f7fa;
+}
+
+.diferenciais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.diferencial {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.diferencial h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+    }
+
+    .servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .diferenciais {
+    grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 45px 20px;
+    }
+}
