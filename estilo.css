@@ -17,12 +17,19 @@ header {
     background-color: #111827;
     color: white;
     text-align: center;
-    padding: 50px 20px;
+    padding: 35px 20px;
 }
 
 header h1 {
-    font-size: 44px;
-    margin: 0 0 10px;
+    font-size: 46px;
+    margin: 0 0 8px;
+    letter-spacing: 1px;
+}
+
+header > p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 header p {
@@ -41,10 +48,13 @@ nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    text-decoration: underline;
+    background-color: #2563eb;
 }
 
 section {
@@ -82,12 +92,14 @@ p {
     display: inline-block;
     background-color: #2563eb;
     color: white;
-    padding: 16px 28px;
+    padding: 15px 28px;
     border-radius: 8px;
+    border: none;
     text-decoration: none;
     font-weight: bold;
     font-size: 16px;
     margin-top: 10px;
+    cursor: pointer;
     transition: 0.3s;
 }
 
@@ -146,9 +158,9 @@ footer {
 
 .servico strong {
     display: block;
-    margin-top: 20px;
+    margin-top: 15px;
+    font-size: 20px;
     color: #2563eb;
-    font-size: 18px;
 }
 
 #diferenciais {
@@ -173,7 +185,319 @@ footer {
     margin-top: 0;
 }
 
+.botao-servico {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.botao-servico:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.sobre-destaque {
+    max-width: 900px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.sobre-destaque div {
+    background-color: #f5f7fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sobre-destaque strong {
+    display: block;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.sobre-destaque span {
+    font-size: 14px;
+}
+
+.rodape-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.rodape-conteudo h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.rodape-conteudo p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.rodape-final {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+}
+
+.rodape-final p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.subtitulo-servicos {
+    max-width: 700px;
+    margin: -10px auto 30px;
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+}
+
+.cta {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 45px 25px;
+    background-color: #eef4ff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.cta h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.servico {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servico:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.orientacao-contato {
+    font-size: 14px;
+    color: #666;
+    max-width: 600px;
+    margin: 15px auto 25px;
+}
+
+#faq {
+    background-color: #f8fafc;
+}
+
+.faq {
+    max-width: 900px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.pergunta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.pergunta h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.pergunta p {
+    margin-bottom: 0;
+    color: #555;
+}
+
+.depoimentos {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.depoimento {
+    background-color: #f5f7fa;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.depoimento p {
+    font-style: italic;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+.depoimento strong {
+    display: block;
+    margin-top: 15px;
+    color: #2563eb;
+}
+
+.whatsapp-fixo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #25d366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-fixo:hover {
+    transform: translateY(-3px);
+}
+
+#localizacao {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background-color: #f5f7fa;
+    padding: 40px 25px;
+    border-radius: 12px;
+}
+
+#localizacao p {
+    max-width: 650px;
+    margin: 10px auto;
+    color: #555;
+}
+
+.botao-header {
+    display: inline-block;
+    margin: 15px 0 20px;
+    padding: 11px 22px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-header:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.cta-depoimentos {
+    max-width: 700px;
+    margin: 35px auto 0;
+    text-align: center;
+}
+
+.cta-depoimentos p {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.beneficios {
+    max-width: 900px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.beneficio {
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.beneficio strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #2563eb;
+}
+
+.beneficio span {
+    font-size: 14px;
+    color: #555;
+}
+
+.subtitulo-header {
+    margin: 0 auto 15px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.destaque-hero {
+    font-weight: bold;
+    color: #2563eb;
+    margin-top: 20px;
+}
+
 @media (max-width: 700px) {
+
+    header h1 {
+    font-size: 38px;
+    }
+
+    #inicio h2 {
+    font-size: 28px;
+    }
+
+    #inicio p {
+    font-size: 16px;
+    }
+
+    .whatsapp-fixo {
+    right: 15px;
+    bottom: 15px;
+    padding: 12px 16px;
+    font-size: 14px;
+    }
+
+    .botao-header {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 20px;
+    }
+
+    nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    }
+
+    nav a {
+    display: block;
+    }
 
     header h1 {
         font-size: 34px;
@@ -193,5 +517,38 @@ footer {
 
     section {
         padding: 45px 20px;
+    }
+
+    .sobre-destaque {
+    grid-template-columns: 1fr;
+    }
+
+    .rodape-conteudo {
+    grid-template-columns: 1fr;
+    text-align: center;
+    }
+
+    .faq {
+    grid-template-columns: 1fr;
+    }
+
+    .depoimentos {
+    grid-template-columns: 1fr;
+    }
+
+    .beneficios {
+    grid-template-columns: 1fr;
+    }
+
+    .rodape-conteudo {
+    gap: 25px;
+    }
+
+    .rodape-conteudo h3 {
+    font-size: 18px;
+    }
+
+    .rodape-final {
+    margin-top: 25px;
     }
 }

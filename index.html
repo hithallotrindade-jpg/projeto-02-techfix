@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechFix - Assistência Técnica</title>
 
+    <meta name="description" content="TechFix - Assistência técnica para computadores, notebooks e celulares. Atendimento rápido, transparente e confiável.">
+    <meta name="theme-color" content="#111827">
+    <link rel="icon" href="img/favicon.jpg">
+
     <link rel="stylesheet" href="estilo.css">
 </head>
 
@@ -13,12 +17,21 @@
 
     <header>
         <h1>TechFix</h1>
-        <p>Assistência técnica rápida e confiável</p>
+        <p class="subtitulo-header">
+        Assistência técnica rápida, transparente e confiável
+        </p>
+
+        <a href="#contato" class="botao-header">
+            Solicitar orçamento
+        </a>
 
         <nav>
             <a href="#inicio">Início</a>
             <a href="#servicos">Serviços</a>
             <a href="#sobre">Sobre</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#faq">Perguntas</a>
+            <a href="#localizacao">Localização</a>
             <a href="#contato">Contato</a>
         </nav>
     </header>
@@ -27,18 +40,33 @@
 
         <section id="inicio">
 
-                <p class="destaque">ASSISTÊNCIA TÉCNICA</p>
+    <p class="destaque" id="mensagemDestaque">
+        ASSISTÊNCIA TÉCNICA
+    </p>
 
-                <h2>Seu equipamento em boas mãos</h2>
+    <h2>Seu equipamento funcionando como deve</h2>
 
-                <p>Consertamos computadores, notebooks e celulares com qualidade, segurança e transparência.</p>
+<p>
+    Manutenção e suporte para computadores, notebooks e celulares,
+    com atendimento rápido, transparente e de confiança.
+</p>
 
-            <a href="#contato" class="botao">Solicitar orçamento</a>
+<p class="destaque-hero">
+    Avaliação, orientação e orçamento antes do serviço.
+</p>
 
-        </section>
+    <button class="botao" id="botaoOrcamento">
+        Solicitar orçamento
+    </button>
+
+    <p>Cliques no botão: <strong id="contador">0</strong></p>
+
+</section>
 
         <section id="servicos">
             <h2>Nossos serviços</h2>
+            <p class="subtitulo-servicos">
+    Soluções para manter seus equipamentos funcionando com segurança e eficiência.</p>
 
 <div class="servicos">
 
@@ -51,6 +79,10 @@
         </p>
 
         <strong>A partir de R$ 80</strong>
+
+        <a href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20manutenção%20de%20computador." class="botao-servico"
+    target="_blank">Solicitar orçamento</a>
+
     </article>
 
     <article class="servico">
@@ -62,6 +94,12 @@
         </p>
 
         <strong>A partir de R$ 100</strong>
+
+        <a
+    href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20manutenção%20de%20notebook."
+    class="botao-servico"
+    target="_blank">Solicitar orçamento</a>
+
     </article>
 
     <article class="servico">
@@ -73,6 +111,12 @@
         </p>
 
         <strong>A partir de R$ 50</strong>
+
+<a
+    href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20manutenção%20de%20celular."
+    class="botao-servico"
+    target="_blank">Solicitar orçamento</a>
+
     </article>
 
 </div>
@@ -110,21 +154,190 @@
 
     </div>
 
+    <div class="beneficios">
+
+    <div class="beneficio">
+        <strong>✓ Avaliação</strong>
+        <span>Analisamos o problema antes do serviço.</span>
+    </div>
+
+    <div class="beneficio">
+        <strong>✓ Transparência</strong>
+        <span>Você sabe o que será realizado.</span>
+    </div>
+
+    <div class="beneficio">
+        <strong>✓ Segurança</strong>
+        <span>Cuidado em cada etapa do atendimento.</span>
+    </div>
+
+</div>
+
 </section>
 
     <section id="sobre">
-            <h2>Sobre a TechFix</h2>
+    <h2>Sobre a TechFix</h2>
 
+    <p>
+        Na TechFix, nosso objetivo é tornar a assistência técnica
+        mais simples, transparente e acessível.
+    </p>
+
+    <p>
+        Avaliamos cada equipamento com atenção e explicamos o problema
+        e as opções de serviço antes de qualquer procedimento.
+    </p>
+
+    <p>
+        Assim, você sabe exatamente o que será feito e pode tomar
+        sua decisão com segurança.
+    </p>
+
+    <div class="sobre-destaque">
+
+    <div>
+        <strong>Atendimento transparente</strong>
+        <span>Você sabe o que será feito.</span>
+    </div>
+
+    <div>
+        <strong>Orçamento inicial</strong>
+        <span>Avaliação antes do serviço.</span>
+    </div>
+
+    <div>
+        <strong>Suporte especializado</strong>
+        <span>Cuidado com seu equipamento.</span>
+    </div>
+
+</div>
+</section>
+
+<section class="cta">
+
+    <h2>Seu equipamento está com problemas?</h2>
+
+    <p>
+        Entre em contato com a TechFix e descubra a melhor solução
+        para o seu equipamento.
+    </p>
+
+    <a href="#contato" class="botao">
+        Falar com a TechFix
+    </a>
+
+</section>
+
+<section id="depoimentos">
+
+    <h2>O que nossos clientes dizem:</h2>
+
+    <div class="depoimentos">
+
+        <article class="depoimento">
             <p>
-                A TechFix nasceu com o objetivo de oferecer assistência
-                técnica de forma simples, transparente e acessível.
+                "Atendimento rápido e muito transparente. Recebi todas as
+                informações antes do serviço."
             </p>
 
+            <strong>Cliente TechFix</strong>
+        </article>
+
+        <article class="depoimento">
             <p>
-                Nosso compromisso é cuidar do seu equipamento e explicar
-                cada etapa do serviço antes de realizar qualquer procedimento.
+                "Meu equipamento foi avaliado com atenção e o atendimento
+                foi muito profissional."
             </p>
-        </section>
+
+            <strong>Cliente TechFix</strong>
+        </article>
+
+        <article class="depoimento">
+            <p>
+                "Gostei da explicação sobre o problema e das opções
+                apresentadas antes do reparo."
+            </p>
+
+            <strong>Cliente TechFix</strong>
+        </article>
+
+    </div>
+
+    <div class="cta-depoimentos">
+
+    <p>
+        Quer contar com um atendimento profissional para seu equipamento?
+    </p>
+
+    <a
+        href="#contato"
+        class="botao"
+    >
+        Solicitar orçamento
+    </a>
+
+    </div>
+
+</section>
+
+
+
+    <section id="faq">
+
+    <h2>Perguntas frequentes</h2>
+
+    <div class="faq">
+
+        <article class="pergunta">
+            <h3>Quanto custa o serviço?</h3>
+            <p>
+                Os valores variam de acordo com o equipamento e o problema.
+                Os preços apresentados no site são valores iniciais.
+            </p>
+        </article>
+
+        <article class="pergunta">
+            <h3>Preciso levar o equipamento para avaliação?</h3>
+            <p>
+                Entre em contato pelo WhatsApp para receber orientações
+                sobre a avaliação do seu equipamento.
+            </p>
+        </article>
+
+        <article class="pergunta">
+            <h3>Vocês fazem orçamento antes do serviço?</h3>
+            <p>
+                Sim. Primeiro avaliamos o problema e informamos os próximos
+                passos antes da realização do serviço.
+            </p>
+        </article>
+
+        <article class="pergunta">
+            <h3>Quais equipamentos são atendidos?</h3>
+            <p>
+                Trabalhamos com computadores, notebooks e celulares.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+    <section id="localizacao">
+
+    <h2>Onde atendemos</h2>
+
+    <p>
+        A TechFix atende clientes da região com assistência técnica
+        para computadores, notebooks e celulares.
+    </p>
+
+    <p>
+        Entre em contato para consultar disponibilidade e condições
+        de atendimento.
+    </p>
+
+</section>
 
         <section id="contato">
 
@@ -134,15 +347,59 @@
 
             <p>Faremos uma avaliação inicial e informaremos os próximos passos.</p>
 
-        <a href="https://wa.me/5500000000000" class="botao">Solicitar orçamento pelo WhatsApp</a>
+            <p class="orientacao-contato">
+            Ao entrar em contato, informe o equipamento e explique brevemente o problema apresentado.
+</p>
+
+        <a
+    href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
+    class="botao"
+    target="_blank"
+>
+    Falar com a TechFix pelo WhatsApp
+</a>
 
     </section>
 
     </main>
 
     <footer>
+
+    <div class="rodape-conteudo">
+
+        <div>
+            <h3>TechFix</h3>
+            <p>
+                Assistência técnica rápida, transparente e confiável.
+            </p>
+        </div>
+
+        <div>
+            <h3>Atendimento</h3>
+            <p>
+                Computadores, notebooks e celulares.
+            </p>
+        </div>
+
+        <div>
+            <h3>Contato</h3>
+            <p>
+                Solicite seu orçamento pelo WhatsApp.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="rodape-final">
         <p>© 2026 TechFix - Assistência Técnica</p>
-    </footer>
+    </div>
+
+</footer>
+    <script src="script.js"></script>
+
+    <a href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-fixo" target="_blank" aria-label="Falar com a TechFix pelo WhatsApp">
+        WhatsApp
+    </a>
 
 </body>
 
