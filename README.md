@@ -22,7 +22,7 @@ Projeto demonstrativo desenvolvido pela TDev Studio para apresentar uma experiê
 5. Revise os serviços realmente oferecidos e remova qualquer informação que não corresponda à empresa.
 6. Atualize o endereço canônico, os metadados e os arquivos `robots.txt` e `sitemap.xml` para o domínio definitivo.
 
-**Importante:** o número de WhatsApp está vazio por padrão. O formulário não abre uma conversa até que o contato comercial seja configurado. Não publique o modelo como site de uma assistência real sem personalizar e validar os dados.
+**Importante:** esta versão de demonstração está configurada com o número de WhatsApp fornecido pelo responsável pelo projeto. Confirme e substitua o contato antes de entregar o site a outra empresa. Não publique o modelo como site de uma assistência real sem personalizar e validar os dados.
 
 ## Executar localmente
 

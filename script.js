@@ -1,7 +1,7 @@
 // TechFix — formulário de orçamento e interações da interface.
 // Configure o WhatsApp comercial com DDI + DDD + número, somente dígitos.
 const TECHFIX_CONFIG = {
-  whatsappNumber: ""
+  whatsappNumber: "5563992563756"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
